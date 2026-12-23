@@ -1,9 +1,0 @@
-model,questions,pass_rate_pct,route_memory_accuracy_pct,source
-GPT-4.1 mini,7,42.86,57.14,Original paper Table IV
-GPT-5 mini,7,42.86,57.14,Original paper Table IV
-GPT-5.2,7,57.14,71.43,Original paper Table IV
-GPT-5.4 mini,7,71.43,71.43,Original paper Table IV
-GPT-5.5,7,100.00,100.00,Original paper Table IV
-GPT-5.6 Sol,7,100.00,100.00,Original paper Table IV
-Gemini 3.6 Flash,7,71.43,100.00,Original paper Table IV
-Gemini 3.1 Pro Preview,7,85.71,100.00,Original paper Table IV
