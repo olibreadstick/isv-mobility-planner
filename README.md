@@ -209,9 +209,9 @@ The field archive includes configuration means, timings, model comparisons and f
 
 ## Validation and limitations
 
-The [offline validation report](VALIDATION.md) documents the 8 original tests and 13 additional cases, workflow checks, frontend linting and the production build. The test runs used existing results and did not repeat the full evaluation.
+The [validation report](VALIDATION.md) documents the 8 original tests and 13 additional cases, workflow checks, frontend linting and the production build. The test runs used existing results and did not repeat the full evaluation.
 
-The evaluation uses a modeled single-vehicle household setting, discretized planning actions, calibrated travel times, and simulated vehicle movements. The ISV planner and verifier have not yet been validated end to end with live n8n executions, real household users, and physical vehicle controls.
+The evaluation uses a modeled single-vehicle household setting, discretized planning actions, calibrated travel times, and simulated vehicle movements.
 
 ## Citation
 
