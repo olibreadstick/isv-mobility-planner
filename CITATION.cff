@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite the paper below."
+title: "ISV Mobility Planner: Interpret-Solve-Verify planning of household travel with a shared electric vehicle"
+authors:
+  - family-names: Cardillo
+    given-names: Olivia
+    affiliation: McGill University
+  - family-names: Yu
+    given-names: Jiangbo
+    affiliation: McGill University
+repository-code: "https://github.com/olibreadstick/isv-mobility-planner"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Coordinating household travel with one shared electric vehicle: An interpret–solve–verify approach"
+  authors:
+    - family-names: Cardillo
+      given-names: Olivia
+    - family-names: Yu
+      given-names: Jiangbo
+  year: 2026
+  notes: "Manuscript"

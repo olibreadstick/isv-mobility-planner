@@ -1,0 +1,4 @@
+configuration,model,successful_runs,mean_response_seconds,mean_tokens,mean_route_accuracy_pct
+full_workflow,GPT-5.2,3/3,118.683,13845,94.44
+llm_only,GPT-5.2,3/3,23.848,9812,75.00
+calendar_tool,GPT-5.2,3/3,19.203,5497,72.22

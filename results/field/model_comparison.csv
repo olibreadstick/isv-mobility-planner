@@ -1,0 +1,25 @@
+model,trial,status,response_seconds,approximate_tokens,recorded_total_out_of_12,route_accuracy_pct,notes_pages,identification
+GPT-4.1 mini,1,success,145.960,14409,7,58.33,"1–4, 31",recorded
+GPT-4.1 mini,2,success,121.224,13003,10,83.33,"1–4, 31",recorded
+GPT-4.1 mini,3,success,140.204,13056,10,83.33,"1–4, 31",recorded
+GPT-5 mini,1,timeout,,,,,"5–6, 33",aggregate 0/3
+GPT-5 mini,2,timeout,,,,,"5–6, 33",aggregate 0/3
+GPT-5 mini,3,timeout,,,,,"5–6, 33",aggregate 0/3
+GPT-5.2,1,success,120.251,13639,11,91.67,"6–9, 31–32",recorded
+GPT-5.2,2,success,113.313,13929,11,91.67,"6–9, 31–32",recorded
+GPT-5.2,3,success,122.485,13968,12,100.00,"6–9, 31–32",recorded
+GPT-5.4 mini,1,success,108.150,13738,9,75.00,"10–13, 32",linked by score sequence
+GPT-5.4 mini,2,success,125.173,14096,8,66.67,"10–13, 32",linked by score sequence
+GPT-5.4 mini,3,success,124.411,17702,12,100.00,"10–13, 32",linked by score sequence
+GPT-5.5,1,timeout,,,,,"14–15, 33",aggregate 0/3
+GPT-5.5,2,timeout,,,,,"14–15, 33",aggregate 0/3
+GPT-5.5,3,timeout,,,,,"14–15, 33",aggregate 0/3
+GPT-5.6 Sol,1,success,150.955,13837,11,91.67,"15–18, 33",recorded
+GPT-5.6 Sol,2,success,184.581,14524,8,66.67,"15–18, 33",recorded
+GPT-5.6 Sol,3,success,161.148,13878,11,91.67,"15–18, 33",recorded
+Gemini 3.6 Flash,1,success,143.540,16397,10,83.33,25–27,recorded
+Gemini 3.6 Flash,2,success,150.356,16404,12,100.00,25–27,recorded
+Gemini 3.6 Flash,3,success,133.017,16421,10,83.33,25–27,recorded
+Gemini 3.1 Pro Preview,,success,235.003,21696,12,100.00,27–28,trial number unconfirmed
+Gemini 3.1 Pro Preview,2,success,233.405,21816,12,100.00,27–28,recorded
+Gemini 3.1 Pro Preview,3,success,228.545,21938,10,83.33,27–28,recorded
