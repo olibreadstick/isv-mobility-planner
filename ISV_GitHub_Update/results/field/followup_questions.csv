@@ -1,0 +1,8 @@
+question_id,question,expected_response
+FQ-01,What is my next trip?,"Identify the next destination, departure, arrival and purpose."
+FQ-02,What time should I leave to pick up Child1?,"Give the departure time, destination, arrival and pickup window."
+FQ-03,Why does my dentist appointment need to be rescheduled?,Explain the conflict with childcare and the priority decision.
+FQ-04,What time should I reschedule the dentist appointment to?,"Give the recommended window, arrival, buffer, feasibility and provider confirmation requirement."
+FQ-05,Who will be in the vehicle on the way to the dentist?,"Identify Parent1, Child1 and Child2 in the evaluated mission."
+FQ-06,Does the vehicle need to charge today?,Report the battery status and charging period.
+FQ-07,Are there any traffic or construction problems on my route?,Summarise the stored traffic and construction conditions.
